@@ -18,7 +18,7 @@
   <link rel="icon" type="image/png" href="assets/favicon-v2.png" />
   <link rel="shortcut icon" href="assets/favicon-v2.png" />
   <link rel="apple-touch-icon" href="assets/favicon-v2.png" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","@id":"https://fixitmobile.us/#localbusiness","name":"FIX IT Mobile iPhone & iPad Repair","url":"https://fixitmobile.us/","image":"https://fixitmobile.us/assets/main-logo.png","telephone":"(612) 424-2111","email":"info@fixitmobile.us","priceRange":"$$","areaServed":["Minneapolis","Edina","Bloomington","Eagan","Apple Valley","Burnsville","Lakeville","Richfield","St. Paul"],"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"153"},"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"iPhone Screen Replacement"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"iPhone Battery Replacement"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Charging Port Repair"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Back Glass Repair"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Camera Repair"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Water Damage Repair"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Samsung Repair"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"iPad Screen Repair"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","@id":"https://fixitmobile.us/#localbusiness","name":"FIX IT Mobile iPhone & iPad Repair","url":"https://fixitmobile.us/","image":"https://fixitmobile.us/assets/main-logo.png","telephone":"(612) 424-2111","email":"info@fixitmobile.us","priceRange":"$$","areaServed":["Minneapolis","Edina","Bloomington","Eagan","Apple Valley","Burnsville","Lakeville","Richfield","St. Paul","Hopkins","Shakopee","Medina","Plymouth","St. Louis Park"],"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"153"},"makesOffer":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"iPhone Screen Replacement"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"iPhone Battery Replacement"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Charging Port Repair"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Back Glass Repair"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Camera Repair"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Water Damage Repair"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Samsung Repair"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"iPad Screen Repair"}}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"FIX IT Mobile","url":"https://fixitmobile.us/"}</script>
   <style>
     :root {
@@ -160,11 +160,46 @@
       margin-bottom: 18px;
     }
 
+    .hero-copy { min-width: 0; }
+    .photo-slides {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      border-radius: 22px;
+    }
+    .photo-slides .hero-photo {
+      flex: 0 0 100%;
+      min-width: 0;
+      scroll-snap-align: start;
+    }
+    .photo-choices {
+      display: flex;
+      gap: 6px;
+      margin-top: 10px;
+      flex-wrap: wrap;
+    }
+    .photo-choices button {
+      border: 1px solid #99afa5;
+      border-radius: 999px;
+      background: #19362b;
+      color: white;
+      padding: 8px 12px;
+      min-height: 44px;
+      font: inherit;
+      cursor: pointer;
+    }
+    .photo-choices button[aria-pressed="true"] {
+      background: #fff7ef;
+      color: #19362b;
+    }
+
     .hero-photo {
       width: 100%;
+      height: auto;
       aspect-ratio: 16 / 10;
       display: block;
       object-fit: cover;
+      object-position: center 60%;
       border-radius: 28px;
       border: 1px solid rgba(255, 255, 255, 0.12);
       box-shadow: 0 22px 40px rgba(0, 0, 0, 0.24);
@@ -782,6 +817,16 @@
       color: #fff7ef;
     }
 
+    .booking-portrait {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+      object-position: 50% 60%;
+      border-radius: 30px;
+    }
+
     .booking-card h2 {
       font-family: Georgia, "Times New Roman", serif;
       font-size: clamp(2rem, 4vw, 3.1rem);
@@ -1315,7 +1360,7 @@
       <a class="call-chip" href="tel:+16124242111" data-drawer-link>Call Now</a>
     </div>
     <div class="drawer-trust">
-      <strong>⭐⭐⭐⭐⭐ Rated 5 Stars</strong>
+      <strong>Rated 4.9 out of 5 on Google</strong>
       <span>We Come To You</span>
       <span>Same-Day Mobile Service</span>
     </div>
@@ -1331,12 +1376,17 @@
     <section class="hero" id="home">
       <div class="hero-copy">
         <div class="hero-media">
-          <img class="hero-photo" src="assets/hero-cracked-devices-optimized.jpg" alt="Cracked iPhone and iPad ready for repair" width="700" height="438" fetchpriority="high" decoding="async" />
-          <div class="hero-badge">
-            <img src="assets/main-logo.png" alt="Fix It Mobile Repair logo" />
+          <div class="photo-slides" id="homepage-photos" role="region" aria-label="Repair and technician photos" tabindex="0">
+            <img class="hero-photo" src="assets/hero-cracked-devices-optimized.jpg" alt="Cracked iPad and phone screens" fetchpriority="high">
+            <img class="hero-photo" src="assets/booking-cracked-iphone-optimized.jpg" alt="Cracked iPhone screen">
+            <img class="hero-photo" src="assets/tony-red-tesla-plate-blurred.png" alt="Tony, your mobile repair technician, beside his red Tesla Model Y">
+          </div>
+          <div class="photo-choices" role="group" aria-label="Choose a photo">
+            <button type="button" aria-controls="homepage-photos" aria-pressed="true">iPad repair</button>
+            <button type="button" aria-controls="homepage-photos" aria-pressed="false">iPhone repair</button>
+            <button type="button" aria-controls="homepage-photos" aria-pressed="false">Meet Tony</button>
           </div>
         </div>
-        <div class="eyebrow">Same-day mobile repair available</div>
         <h1><span>We Fit Your Schedule.</span><span>We Come To You.</span></h1>
         <p>Home &bull; Office &bull; Workplace &bull; Same-Day Mobile Repair</p>
         <p>Professional iPhone, iPad &amp; Samsung repair at your home, office, or workplace. Most repairs are completed in about 20-30 minutes.</p>
@@ -1444,9 +1494,9 @@
 
     <section id="trust">
       <div class="trust-band" aria-label="FIX IT Mobile trust signals">
-        <div>&#9733;&#9733;&#9733;&#9733;&#9733; 153+ Google Reviews</div>
+        <div>153+ Google Reviews</div>
         <div>4.9 Rating</div>
-        <div>Thousands of Devices Repaired</div>
+        <div>Home and Office Visits</div>
         <div>Fast Response Time</div>
         <div>Premium Parts</div>
         <div>Licensed Business</div>
@@ -1544,8 +1594,9 @@
         </article>
         <article class="service-card">
           <h3>Gorilla Screen Protector</h3>
-          <p>Gorilla screen protector options for popular phones and iPads, with installation included.</p>
+          <p>Want a screen protector installed during your repair? Choose one when you book.</p>
           <div class="price">Protectors from $29.99 installed</div>
+          <p><a href="accessories.html">See protector options and prices</a></p>
           <p>Installation is free with purchase.</p>
         </article>
       </div>
@@ -1553,16 +1604,12 @@
 
     <section id="book">
       <div class="booking">
+        <img class="booking-portrait" src="assets/tony-red-tesla-plate-blurred.png" alt="Tony standing beside his red Tesla Model Y" width="1152" height="1536" loading="lazy" decoding="async">
         <div class="booking-card">
-          <h2>Start your mobile repair request.</h2>
-          <p>Use the booking page to send your contact info, choose your device type, and describe the issue. We review your request and contact you with pricing, availability, and next steps.</p>
-          <div class="policy">Simple request. Clear follow-up. Mobile repair that comes to you.</div>
-        </div>
-        <div class="booking-note">
-          <h3>Ready to send details?</h3>
-          <p>Customers can send the repair request in a minute or two, then text or email photos later if the issue needs a closer look.</p>
+          <h2>Hi, I&rsquo;m Tony.</h2>
+          <p>I&rsquo;m the technician who comes to your home or office. When it&rsquo;s time for your repair, look for my red Tesla Model Y.</p>
+          <p>Tell me your phone model and what needs fixing. I&rsquo;ll confirm the price and appointment time with you before I head over.</p>
           <a class="button button-primary" href="booking.html">Request a Repair</a>
-          <p class="microcopy">The booking page includes the repair request form, photo instructions, and a simple process that makes getting help easy.</p>
         </div>
       </div>
     </section>
@@ -1583,6 +1630,11 @@
           <a class="area-pill" href="iphone-repair-lakeville/"><strong>Lakeville</strong><span>Repair that comes to Lakeville homes, offices, and busy family schedules.</span><em>View Lakeville page</em></a>
           <a class="area-pill" href="iphone-repair-richfield/"><strong>Richfield</strong><span>On-site phone repair near Richfield apartments, homes, offices, and business areas.</span><em>View Richfield page</em></a>
           <a class="area-pill" href="iphone-repair-st-paul/"><strong>St. Paul</strong><span>Mobile iPhone, iPad, and Samsung repair for St. Paul homes and workplaces.</span><em>View St. Paul page</em></a>
+          <a class="area-pill" href="iphone-repair-hopkins/"><strong>Hopkins</strong><span>Book a mobile repair at your home or workplace.</span><em>View Hopkins page</em></a>
+          <a class="area-pill" href="iphone-repair-shakopee/"><strong>Shakopee</strong><span>Book a mobile repair at your home or workplace.</span><em>View Shakopee page</em></a>
+          <a class="area-pill" href="iphone-repair-medina/"><strong>Medina</strong><span>Book a mobile repair at your home or workplace.</span><em>View Medina page</em></a>
+          <a class="area-pill" href="iphone-repair-plymouth/"><strong>Plymouth</strong><span>Book a mobile repair at your home or workplace.</span><em>View Plymouth page</em></a>
+          <a class="area-pill" href="iphone-repair-st-louis-park/"><strong>St. Louis Park</strong><span>Book a mobile repair at your home or workplace.</span><em>View St. Louis Park page</em></a>
         </div>
       </div>
     </section>
@@ -1655,6 +1707,20 @@
     </footer>
   </main>
   <script>
+    const photoSlides = document.querySelector(".photo-slides");
+    const photoButtons = [...document.querySelectorAll(".photo-choices button")];
+    photoButtons.forEach((button, index) => {
+      button.addEventListener("click", () => {
+        photoSlides.scrollLeft = index * photoSlides.clientWidth;
+      });
+    });
+    photoSlides.addEventListener("scroll", () => {
+      const selected = Math.round(photoSlides.scrollLeft / photoSlides.clientWidth);
+      photoButtons.forEach((button, index) => {
+        button.setAttribute("aria-pressed", String(index === selected));
+      });
+    }, { passive: true });
+
     let headerCollapsed = false;
     let lockedScrollY = 0;
 

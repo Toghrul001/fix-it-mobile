@@ -966,7 +966,7 @@
       <a class="call-chip" href="tel:+16124242111" data-drawer-link>Call Now</a>
     </div>
     <div class="drawer-trust">
-      <strong>⭐⭐⭐⭐⭐ Rated 5 Stars</strong>
+      <strong>Rated 4.9 out of 5 on Google</strong>
       <span>We Come To You</span>
       <span>Same-Day Mobile Service</span>
     </div>
@@ -1047,37 +1047,6 @@
 
           <div class="field-grid">
             <div class="field">
-              <label for="first-name">First name</label>
-              <input id="first-name" name="First name" type="text" autocomplete="given-name" required />
-            </div>
-            <div class="field">
-              <label for="last-name">Last name</label>
-              <input id="last-name" name="Last name" type="text" autocomplete="family-name" required />
-            </div>
-          </div>
-
-          <div class="field-grid">
-            <div class="field">
-              <label for="email">Email</label>
-              <input id="email" name="email" type="email" autocomplete="email" required />
-            </div>
-            <div class="field">
-              <label for="phone">Cell phone</label>
-              <input id="phone" name="Cell phone" type="tel" autocomplete="tel" placeholder="(612) 424-2111" required />
-            </div>
-          </div>
-
-          <div class="stacked-field contact-options">
-            <label>Best way to reach you <span class="label-note">Choose at least one</span></label>
-            <div class="option-row">
-              <label class="option-pill"><input type="checkbox" name="Preferred contact" value="Call" checked /> Call me</label>
-              <label class="option-pill"><input type="checkbox" name="Preferred contact" value="Text" /> Text me</label>
-              <label class="option-pill"><input type="checkbox" name="Preferred contact" value="Email" /> Email me</label>
-            </div>
-          </div>
-
-          <div class="field-grid">
-            <div class="field">
               <label for="device-type">Device type</label>
               <select id="device-type" name="Device type" required>
                 <option value="">Choose a device</option>
@@ -1110,6 +1079,54 @@
                 <option>Back glass repair</option>
                 <option>Diagnostic / not sure yet</option>
               </select>
+            </div>
+          </div>
+
+          <div class="photo-note" id="repair-pricing" aria-live="polite">
+            <strong>Repair pricing</strong>
+            <span id="price-detail">iPhone screens start at $59.99 and iPhone batteries start at $39.99. Tony will confirm your model, price, and visit before you book.</span>
+          </div>
+
+          <div class="stacked-field contact-options">
+            <label>Want a screen protector installed while I&#39;m there? <span class="label-note">Optional</span></label>
+            <div class="option-row">
+              <label class="option-pill"><input type="checkbox" name="Add-on interest" value="iPhone Gorilla screen protector" /> iPhone &middot; $29.99 installed</label>
+              <label class="option-pill"><input type="checkbox" name="Add-on interest" value="iPad Gorilla screen protector" /> iPad &middot; $39.99 installed</label>
+              <label class="option-pill"><input type="checkbox" name="Add-on interest" value="iPad Pro 12.9-inch Gorilla screen protector" /> iPad Pro 12.9-inch &middot; $49.99 installed</label>
+              <label class="option-pill"><input type="checkbox" name="Add-on interest" value="Privacy Gorilla screen protector" /> Privacy Gorilla screen protector</label>
+            </div>
+          </div>
+
+          <p class="helper-copy">Tony will confirm the fit for your model and quote any privacy option before your visit.</p>
+
+          <div class="field-grid">
+            <div class="field">
+              <label for="first-name">First name</label>
+              <input id="first-name" name="First name" type="text" autocomplete="given-name" required />
+            </div>
+            <div class="field">
+              <label for="last-name">Last name</label>
+              <input id="last-name" name="Last name" type="text" autocomplete="family-name" required />
+            </div>
+          </div>
+
+          <div class="field-grid">
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required />
+            </div>
+            <div class="field">
+              <label for="phone">Cell phone</label>
+              <input id="phone" name="Cell phone" type="tel" autocomplete="tel" placeholder="(612) 424-2111" required />
+            </div>
+          </div>
+
+          <div class="stacked-field contact-options">
+            <label>Best way to reach you <span class="label-note">Choose at least one</span></label>
+            <div class="option-row">
+              <label class="option-pill"><input type="checkbox" name="Preferred contact" value="Call" checked /> Call me</label>
+              <label class="option-pill"><input type="checkbox" name="Preferred contact" value="Text" /> Text me</label>
+              <label class="option-pill"><input type="checkbox" name="Preferred contact" value="Email" /> Email me</label>
             </div>
           </div>
 
@@ -1175,18 +1192,7 @@
             </div>
           </div>
 
-          <p class="helper-copy">Tell us your preferred day or time if you have one. We will contact you to confirm availability before we stop by.</p>
-
-          <div class="stacked-field contact-options">
-            <label>Interested in adding protection? <span class="label-note">Optional</span></label>
-            <div class="option-row">
-              <label class="option-pill"><input type="checkbox" name="Add-on interest" value="iPhone Gorilla screen protector" /> iPhone Gorilla screen protector</label>
-              <label class="option-pill"><input type="checkbox" name="Add-on interest" value="iPad Gorilla screen protector" /> iPad Gorilla screen protector</label>
-              <label class="option-pill"><input type="checkbox" name="Add-on interest" value="Privacy Gorilla screen protector" /> Privacy Gorilla screen protector</label>
-            </div>
-          </div>
-
-          <p class="helper-copy">If you want a Gorilla screen protector during your appointment, check it here and we will include it in the follow-up.</p>
+          <p class="helper-copy">Choose a day that works for you. Tony will confirm the appointment time and price with you before the visit.</p>
 
           <div class="button-row">
               <button class="button button-primary" type="submit">Send Repair Request</button>
@@ -1309,6 +1315,39 @@
     const otherDeviceInput = document.getElementById("other-device");
     const repairForm = document.getElementById("repair-form");
     const formStatus = document.getElementById("form-status");
+
+    const deviceModel = document.getElementById("device-model");
+    const serviceNeeded = document.getElementById("service-needed");
+    const priceDetail = document.getElementById("price-detail");
+    const startingPrices = {
+      iPhone: { "Screen repair": "$59.99", "Battery replacement": "$39.99", "Charging port repair": "$39.99" },
+      Samsung: { "Charging port repair": "$49.99" }
+    };
+    const pricingIntro = priceDetail.textContent;
+
+    function updatePricing() {
+      const device = deviceType.value;
+      const service = serviceNeeded.value;
+      const model = deviceModel.value.trim() || device || "your device";
+      let message = pricingIntro;
+      if (service && device) {
+        const price = startingPrices[device]?.[service];
+        if (price) {
+          message = service + " starts at " + price + " on eligible " + device + " models. Tony will confirm the exact price for " + model + " before your visit.";
+        } else if (service === "Gorilla screen protector" && ["iPhone", "iPad"].includes(device)) {
+          message = device === "iPhone" ? "Standard iPhone protector: $29.99 installed." : "Standard iPad protector: $39.99 installed, or $49.99 for iPad Pro 12.9-inch.";
+          message += " Tony will confirm fit and availability for " + model + ".";
+        } else {
+          message = "Tony will quote " + service.toLowerCase() + " for " + model + " after checking the model and repair details, before you agree to a visit.";
+        }
+      }
+      priceDetail.textContent = message;
+    }
+
+    deviceType.addEventListener("change", updatePricing);
+    serviceNeeded.addEventListener("change", updatePricing);
+    deviceModel.addEventListener("input", updatePricing);
+    updatePricing();
 
     const syncOtherDeviceField = () => {
       const showOther = deviceType.value === "Other";

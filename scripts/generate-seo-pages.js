@@ -251,6 +251,106 @@ const cities = [
       ["Can you repair Samsung phones and iPads?", "Yes. We repair many Samsung and iPad models after confirming the exact model and issue."],
       ["Do you provide water damage diagnostics?", "Yes. We inspect liquid exposure and explain realistic options before recommending repair."]
     ]
+  },
+  {
+    "name": "Hopkins",
+    "slug": "iphone-repair-hopkins",
+    "title": "Mobile iPhone Repair in Hopkins | FIX IT Mobile",
+    "description": "Request iPhone screen, battery, and charging port repair at your home or office in Hopkins. Tony confirms parts, price, and visit time before arrival.",
+    "h1": "Mobile iPhone Repair in Hopkins",
+    "subhead": "Book a repair at home or at work.",
+    "intro": [
+      "Tell Tony which iPhone you have and what went wrong. For a cracked screen or weak battery, he can check part options for your model before scheduling the visit."
+    ],
+    "local": [
+      "If you work near Mainstreet, request an office visit and include the building entrance where Tony can meet you."
+    ],
+    "faq": [
+      [
+        "How do I request a visit in Hopkins?",
+        "Enter your service address, device model, and preferred day on the booking form. Tony will contact you to confirm the price and appointment."
+      ]
+    ]
+  },
+  {
+    "name": "Shakopee",
+    "slug": "iphone-repair-shakopee",
+    "title": "Mobile iPhone Repair in Shakopee | FIX IT Mobile",
+    "description": "Request iPhone screen, battery, and charging port repair at your home or office in Shakopee. Tony confirms parts, price, and visit time before arrival.",
+    "h1": "Mobile iPhone Repair in Shakopee",
+    "subhead": "Book a repair at home or at work.",
+    "intro": [
+      "Tell Tony which iPhone you have and what went wrong. For a cracked screen or weak battery, he can check part options for your model before scheduling the visit."
+    ],
+    "local": [
+      "Booking around a shift in Shakopee? Include your break window and a meeting spot so Tony can check the route before you step away."
+    ],
+    "faq": [
+      [
+        "How do I request a visit in Shakopee?",
+        "Enter your service address, device model, and preferred day on the booking form. Tony will contact you to confirm the price and appointment."
+      ]
+    ]
+  },
+  {
+    "name": "Medina",
+    "slug": "iphone-repair-medina",
+    "title": "Mobile iPhone Repair in Medina | FIX IT Mobile",
+    "description": "Request iPhone screen, battery, and charging port repair at your home or office in Medina. Tony confirms parts, price, and visit time before arrival.",
+    "h1": "Mobile iPhone Repair in Medina",
+    "subhead": "Book a repair at home or at work.",
+    "intro": [
+      "Tell Tony which iPhone you have and what went wrong. For a cracked screen or weak battery, he can check part options for your model before scheduling the visit."
+    ],
+    "local": [
+      "For a home visit in Medina, include your driveway or gate instructions so Tony can find the right entrance."
+    ],
+    "faq": [
+      [
+        "How do I request a visit in Medina?",
+        "Enter your service address, device model, and preferred day on the booking form. Tony will contact you to confirm the price and appointment."
+      ]
+    ]
+  },
+  {
+    "name": "Plymouth",
+    "slug": "iphone-repair-plymouth",
+    "title": "Mobile iPhone Repair in Plymouth | FIX IT Mobile",
+    "description": "Request iPhone screen, battery, and charging port repair at your home or office in Plymouth. Tony confirms parts, price, and visit time before arrival.",
+    "h1": "Mobile iPhone Repair in Plymouth",
+    "subhead": "Book a repair at home or at work.",
+    "intro": [
+      "Tell Tony which iPhone you have and what went wrong. For a cracked screen or weak battery, he can check part options for your model before scheduling the visit."
+    ],
+    "local": [
+      "For a Plymouth office visit, include the suite and visitor parking details. If several phones need work, list each model in the request."
+    ],
+    "faq": [
+      [
+        "How do I request a visit in Plymouth?",
+        "Enter your service address, device model, and preferred day on the booking form. Tony will contact you to confirm the price and appointment."
+      ]
+    ]
+  },
+  {
+    "name": "St. Louis Park",
+    "slug": "iphone-repair-st-louis-park",
+    "title": "Mobile iPhone Repair in St. Louis Park | FIX IT Mobile",
+    "description": "Request iPhone screen, battery, and charging port repair at your home or office in St. Louis Park. Tony confirms parts, price, and visit time before arrival.",
+    "h1": "Mobile iPhone Repair in St. Louis Park",
+    "subhead": "Book a repair at home or at work.",
+    "intro": [
+      "Tell Tony which iPhone you have and what went wrong. For a cracked screen or weak battery, he can check part options for your model before scheduling the visit."
+    ],
+    "local": [
+      "For an apartment visit in St. Louis Park, suggest a lobby or entrance where you can meet Tony with your phone."
+    ],
+    "faq": [
+      [
+        "How do I request a visit in St. Louis Park?",
+        "Enter your service address, device model, and preferred day on the booking form. Tony will contact you to confirm the price and appointment."
+      ]
+    ]
   }
 ];
 
