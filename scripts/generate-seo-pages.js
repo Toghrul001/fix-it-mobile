@@ -351,6 +351,106 @@ const cities = [
         "Enter your service address, device model, and preferred day on the booking form. Tony will contact you to confirm the price and appointment."
       ]
     ]
+  },
+  {
+    "name": "Minnetonka",
+    "slug": "iphone-repair-minnetonka",
+    "title": "Mobile iPhone Repair in Minnetonka | FIX IT Mobile",
+    "description": "Mobile iPhone repair in Minnetonka, Minnesota. Request a screen repair at home or at work. Tony confirms the price and appointment before the visit.",
+    "h1": "Mobile iPhone Repair in Minnetonka",
+    "subhead": "Request a screen repair at home or at work.",
+    "intro": [
+      "If your screen still lights up after a drop, mention whether touch works across the whole display. Send the exact iPhone model so Tony can check screen options and quote the repair before driving to Minnetonka."
+    ],
+    "local": [
+      "When booking in Minnetonka, enter the address where you want Tony to meet you. Service is by appointment at your home or workplace."
+    ],
+    "faq": [
+      [
+        "Can I arrange a visit during my workday?",
+        "Yes. Include your workplace address, where to meet you, and a preferred time window. Tony will confirm the appointment before arriving."
+      ]
+    ]
+  },
+  {
+    "name": "Golden Valley",
+    "slug": "iphone-repair-golden-valley",
+    "title": "Mobile iPhone Repair in Golden Valley | FIX IT Mobile",
+    "description": "Mobile iPhone repair in Golden Valley, Minnesota. Arrange an office visit for one or more devices. Tony confirms the price and appointment before the visit.",
+    "h1": "Mobile iPhone Repair in Golden Valley",
+    "subhead": "Arrange an office visit for one or more devices.",
+    "intro": [
+      "For an office visit in Golden Valley, include the suite or reception desk where Tony should meet you. If a second phone needs work, list both models and symptoms so he can check the parts for each one."
+    ],
+    "local": [
+      "When booking in Golden Valley, enter the address where you want Tony to meet you. Service is by appointment at your home or workplace."
+    ],
+    "faq": [
+      [
+        "What if I need my phone for work calls?",
+        "Tell Tony when you need your phone back. He can discuss the expected repair time for your model before you agree to a visit."
+      ]
+    ]
+  },
+  {
+    "name": "Chanhassen",
+    "slug": "iphone-repair-chanhassen",
+    "title": "Mobile iPhone Repair in Chanhassen | FIX IT Mobile",
+    "description": "Mobile iPhone repair in Chanhassen, Minnesota. Get help with a weak battery or charging trouble. Tony confirms the price and appointment before the visit.",
+    "h1": "Mobile iPhone Repair in Chanhassen",
+    "subhead": "Get help with a weak battery or charging trouble.",
+    "intro": [
+      "A phone that shuts down early and a phone that only charges with the cable at an angle may need different repairs. Describe what happens when you plug it in so Tony can plan your Chanhassen visit."
+    ],
+    "local": [
+      "When booking in Chanhassen, enter the address where you want Tony to meet you. Service is by appointment at your home or workplace."
+    ],
+    "faq": [
+      [
+        "Can I request help before I know which repair I need?",
+        "Yes. Choose the diagnostic option when booking and describe the symptoms. Tony will follow up with the next step."
+      ]
+    ]
+  },
+  {
+    "name": "Shorewood",
+    "slug": "iphone-repair-shorewood",
+    "title": "Mobile iPhone Repair in Shorewood | FIX IT Mobile",
+    "description": "Mobile iPhone repair in Shorewood, Minnesota. Book a home visit for a cracked or unresponsive screen. Tony confirms the price and appointment before the visit.",
+    "h1": "Mobile iPhone Repair in Shorewood",
+    "subhead": "Book a home visit for a cracked or unresponsive screen.",
+    "intro": [
+      "For a home visit in Shorewood, include the service address and a contact number that works even if the damaged phone cannot receive calls. Tony will confirm the visit and the screen options for your model."
+    ],
+    "local": [
+      "When booking in Shorewood, enter the address where you want Tony to meet you. Service is by appointment at your home or workplace."
+    ],
+    "faq": [
+      [
+        "How can I identify my iPhone if the display is black?",
+        "If you still have the original box or purchase receipt, look for the model name there. If you are unsure, mention that in your request."
+      ]
+    ]
+  },
+  {
+    "name": "Chaska",
+    "slug": "iphone-repair-chaska",
+    "title": "Mobile iPhone Repair in Chaska | FIX IT Mobile",
+    "description": "Mobile iPhone repair in Chaska, Minnesota. Request a repair quote and a preferred appointment day. Tony confirms the price and appointment before the visit.",
+    "h1": "Mobile iPhone Repair in Chaska",
+    "subhead": "Request a repair quote and a preferred appointment day.",
+    "intro": [
+      "If your phone glass is cracked, mention whether the damage is on the front, back, or both. That detail and the model name help Tony check the right parts before scheduling a visit to Chaska."
+    ],
+    "local": [
+      "When booking in Chaska, enter the address where you want Tony to meet you. Service is by appointment at your home or workplace."
+    ],
+    "faq": [
+      [
+        "Does choosing a day reserve my appointment?",
+        "Choose the day that works for you and include your home or office address. Tony will confirm parts, pricing, and the appointment time before the visit."
+      ]
+    ]
   }
 ];
 
