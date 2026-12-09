@@ -887,7 +887,7 @@ function localBusinessSchema(page, extra = {}) {
     aggregateRating: {
       "@type": "AggregateRating",
       ratingValue: "4.9",
-      reviewCount: "153"
+      reviewCount: "183"
     },
     makesOffer: services.map((service) => ({
       "@type": "Offer",
@@ -979,7 +979,7 @@ function cityPage(city) {
     </section>
 
     <section class="trust-grid" aria-label="Why customers trust FIX IT Mobile">
-      <div class="trust-item">&#9733; 153+ Google Reviews</div>
+      <div class="trust-item">&#9733; 183 Google Reviews</div>
       <div class="trust-item">4.9-Star Rating</div>
       <div class="trust-item">Same-Day Service</div>
       <div class="trust-item">Premium OLED Screens Available</div>
@@ -1011,7 +1011,7 @@ function cityPage(city) {
         <h2>Google Reviews</h2>
         <p>Local customers choose FIX IT Mobile because the repair is convenient, direct, and handled professionally.</p>
         <div class="review-stats">
-          <span>&#9733; 153+ Google Reviews</span>
+          <span>&#9733; 183 Google Reviews</span>
           <span>4.9-Star Rating</span>
           <span>Warranty Included</span>
         </div>
@@ -1078,7 +1078,7 @@ function servicePage(service) {
     </section>
 
     <section class="trust-grid" aria-label="FIX IT Mobile trust signals">
-      <div class="trust-item">&#9733; 153+ Google Reviews</div>
+      <div class="trust-item">&#9733; 183 Google Reviews</div>
       <div class="trust-item">4.9-Star Rating</div>
       <div class="trust-item">Same-Day Service</div>
       <div class="trust-item">Premium OLED Screens Available</div>
@@ -1103,7 +1103,7 @@ function servicePage(service) {
         <h2>Google Reviews</h2>
         <p>Customers across the Twin Cities trust us for convenient repair, fast turnaround, and clear communication.</p>
         <div class="review-stats">
-          <span>&#9733; 153+ Google Reviews</span>
+          <span>&#9733; 183 Google Reviews</span>
           <span>4.9-Star Rating</span>
           <span>Same-Day Service</span>
           <span>Premium Parts</span>
@@ -1163,7 +1163,7 @@ function modelPage(model) {
     </section>
 
     <section class="trust-grid" aria-label="FIX IT Mobile trust signals">
-      <div class="trust-item">&#9733; 153+ Google Reviews</div>
+      <div class="trust-item">&#9733; 183 Google Reviews</div>
       <div class="trust-item">4.9-Star Rating</div>
       <div class="trust-item">Same-Day Service</div>
       <div class="trust-item">Premium Parts</div>
@@ -1186,9 +1186,9 @@ function modelPage(model) {
       </div>
       <aside class="review-panel" id="google-reviews">
         <h2>Google Reviews</h2>
-        <p>153+ Google Reviews, a 4.9-star rating, fast response time, and professional mobile service across the Twin Cities.</p>
+        <p>183 Google Reviews, a 4.9-star rating, fast response time, and professional mobile service across the Twin Cities.</p>
         <div class="review-stats">
-          <span>&#9733; 153+ Google Reviews</span>
+          <span>&#9733; 183 Google Reviews</span>
           <span>4.9 Rating</span>
           <span>No Waiting in Repair Shops</span>
         </div>
