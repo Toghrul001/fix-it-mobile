@@ -14,7 +14,7 @@ const cities = [
     slug: "iphone-repair-minneapolis",
     title: "Mobile iPhone Repair in Minneapolis | FIX IT Mobile",
     description: "Mobile iPhone repair in Minneapolis. FIX IT Mobile comes to homes, apartments, workplaces, and Downtown Minneapolis offices for same-day phone repair.",
-    h1: "Mobile iPhone Repair in Minneapolis",
+    h1: "Cell Phone Repair in Minneapolis",
     subhead: "We Fit Your Schedule. We Come To You.",
     intro: [
       "Minneapolis customers often have full calendars, limited parking, and very little patience for sitting in a repair shop lobby. FIX IT Mobile is built for that reality. We travel to your home, apartment, office, or workplace and handle common iPhone, iPad, and Samsung repairs where your day already is.",
@@ -41,7 +41,7 @@ const cities = [
     slug: "iphone-repair-edina",
     title: "Mobile iPhone Repair in Edina | FIX IT Mobile",
     description: "FIX IT Mobile provides mobile iPhone repair in Edina for homes, offices, and workplaces. Same-day screen, battery, charging, iPad, and Samsung repair.",
-    h1: "Mobile iPhone Repair in Edina",
+    h1: "Cell Phone Repair in Edina",
     subhead: "We Fit Your Schedule. We Come To You.",
     intro: [
       "Edina residents value service that is punctual, clear, and convenient. FIX IT Mobile brings professional phone and tablet repair directly to your home, office, or workplace so you do not have to rearrange your entire day around a cracked screen or weak battery.",
@@ -68,7 +68,7 @@ const cities = [
     slug: "iphone-repair-bloomington",
     title: "Mobile iPhone Repair in Bloomington | FIX IT Mobile",
     description: "Mobile iPhone repair for Bloomington residents and businesses. We come to homes, offices, hotels, and workplaces for fast phone and tablet repair.",
-    h1: "Mobile iPhone Repair in Bloomington",
+    h1: "Cell Phone Repair in Bloomington",
     subhead: "We Fit Your Schedule. We Come To You.",
     intro: [
       "Bloomington is a city where people are often moving between work, home, errands, airport travel, and appointments. FIX IT Mobile makes phone repair fit into that kind of day by coming directly to your home, office, hotel, or workplace.",
@@ -95,7 +95,7 @@ const cities = [
     slug: "iphone-repair-eagan",
     title: "Mobile iPhone Repair in Eagan | FIX IT Mobile",
     description: "Same-day mobile iPhone repair in Eagan. We come to homes, offices, and workplaces for iPhone, iPad, and Samsung repairs.",
-    h1: "Mobile iPhone Repair in Eagan",
+    h1: "Cell Phone Repair in Eagan",
     subhead: "We Fit Your Schedule. We Come To You.",
     intro: [
       "Eagan neighborhoods are spread out, and a broken phone can turn a normal day into a string of inconvenient stops. FIX IT Mobile removes the store visit by bringing mobile iPhone repair to your home, office, or workplace in Eagan.",
@@ -122,7 +122,7 @@ const cities = [
     slug: "iphone-repair-apple-valley",
     title: "Mobile iPhone Repair in Apple Valley | FIX IT Mobile",
     description: "FIX IT Mobile serves Apple Valley homeowners, offices, and workplaces with mobile iPhone repair, iPad repair, Samsung repair, and same-day service.",
-    h1: "Mobile iPhone Repair in Apple Valley",
+    h1: "Cell Phone Repair in Apple Valley",
     subhead: "We Fit Your Schedule. We Come To You.",
     intro: [
       "Apple Valley homeowners and busy families do not always have time to leave a device at a repair shop. FIX IT Mobile brings phone and tablet repair to your location, whether that is home, an office, or a workplace appointment.",
@@ -149,7 +149,7 @@ const cities = [
     slug: "iphone-repair-burnsville",
     title: "Mobile iPhone Repair in Burnsville | FIX IT Mobile",
     description: "Mobile iPhone repair in Burnsville for commuters, homeowners, offices, and workplaces. Same-day screen, battery, iPad, and Samsung repair.",
-    h1: "Mobile iPhone Repair in Burnsville",
+    h1: "Cell Phone Repair in Burnsville",
     subhead: "We Fit Your Schedule. We Come To You.",
     intro: [
       "Burnsville commuters and homeowners often need phone repair that does not add another stop to an already busy day. FIX IT Mobile comes to your home, office, or workplace so you can get help without sitting in a repair shop.",
@@ -176,7 +176,7 @@ const cities = [
     slug: "iphone-repair-lakeville",
     title: "Mobile iPhone Repair in Lakeville | FIX IT Mobile",
     description: "Mobile iPhone repair in Lakeville for homes, offices, and workplaces. FIX IT Mobile comes to you for iPhone, iPad, and Samsung repairs.",
-    h1: "Mobile iPhone Repair in Lakeville",
+    h1: "Cell Phone Repair in Lakeville",
     subhead: "We Fit Your Schedule. We Come To You.",
     intro: [
       "Lakeville customers often choose mobile phone repair because the city is spread across neighborhoods, schools, parks, and busy commuting routes. FIX IT Mobile comes to your home, office, or workplace so a broken phone does not turn into a long round trip.",
@@ -203,7 +203,7 @@ const cities = [
     slug: "iphone-repair-richfield",
     title: "Mobile iPhone Repair in Richfield | FIX IT Mobile",
     description: "FIX IT Mobile provides mobile iPhone repair in Richfield for homes, apartments, offices, and workplaces near Minneapolis and Edina.",
-    h1: "Mobile iPhone Repair in Richfield",
+    h1: "Cell Phone Repair in Richfield",
     subhead: "We Fit Your Schedule. We Come To You.",
     intro: [
       "Richfield is close to everything, but a repair shop errand can still eat up more time than expected. FIX IT Mobile brings iPhone, iPad, and Samsung repair to your home, apartment, office, or workplace so you can stay focused on your day.",
@@ -230,7 +230,7 @@ const cities = [
     slug: "iphone-repair-st-paul",
     title: "Mobile iPhone Repair in St. Paul | FIX IT Mobile",
     description: "Mobile iPhone repair in St. Paul. FIX IT Mobile comes to homes, offices, workplaces, and neighborhoods across Saint Paul.",
-    h1: "Mobile iPhone Repair in St. Paul",
+    h1: "Cell Phone Repair in St. Paul",
     subhead: "We Fit Your Schedule. We Come To You.",
     intro: [
       "St. Paul customers need phone repair that works around neighborhoods, parking, work schedules, and family routines. FIX IT Mobile brings professional iPhone, iPad, and Samsung repair to your home, office, or workplace so you can skip the shop visit.",
