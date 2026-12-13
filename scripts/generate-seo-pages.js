@@ -257,7 +257,7 @@ const cities = [
     "slug": "iphone-repair-hopkins",
     "title": "Mobile iPhone Repair in Hopkins | FIX IT Mobile",
     "description": "Request iPhone screen, battery, and charging port repair at your home or office in Hopkins. Tony confirms parts, price, and visit time before arrival.",
-    "h1": "Mobile iPhone Repair in Hopkins",
+    "h1": "Cell Phone Repair in Hopkins",
     "subhead": "Book a repair at home or at work.",
     "intro": [
       "Tell Tony which iPhone you have and what went wrong. For a cracked screen or weak battery, he can check part options for your model before scheduling the visit."
@@ -277,7 +277,7 @@ const cities = [
     "slug": "iphone-repair-shakopee",
     "title": "Mobile iPhone Repair in Shakopee | FIX IT Mobile",
     "description": "Request iPhone screen, battery, and charging port repair at your home or office in Shakopee. Tony confirms parts, price, and visit time before arrival.",
-    "h1": "Mobile iPhone Repair in Shakopee",
+    "h1": "Cell Phone Repair in Shakopee",
     "subhead": "Book a repair at home or at work.",
     "intro": [
       "Tell Tony which iPhone you have and what went wrong. For a cracked screen or weak battery, he can check part options for your model before scheduling the visit."
@@ -297,7 +297,7 @@ const cities = [
     "slug": "iphone-repair-medina",
     "title": "Mobile iPhone Repair in Medina | FIX IT Mobile",
     "description": "Request iPhone screen, battery, and charging port repair at your home or office in Medina. Tony confirms parts, price, and visit time before arrival.",
-    "h1": "Mobile iPhone Repair in Medina",
+    "h1": "Cell Phone Repair in Medina",
     "subhead": "Book a repair at home or at work.",
     "intro": [
       "Tell Tony which iPhone you have and what went wrong. For a cracked screen or weak battery, he can check part options for your model before scheduling the visit."
@@ -317,7 +317,7 @@ const cities = [
     "slug": "iphone-repair-plymouth",
     "title": "Mobile iPhone Repair in Plymouth | FIX IT Mobile",
     "description": "Request iPhone screen, battery, and charging port repair at your home or office in Plymouth. Tony confirms parts, price, and visit time before arrival.",
-    "h1": "Mobile iPhone Repair in Plymouth",
+    "h1": "Cell Phone Repair in Plymouth",
     "subhead": "Book a repair at home or at work.",
     "intro": [
       "Tell Tony which iPhone you have and what went wrong. For a cracked screen or weak battery, he can check part options for your model before scheduling the visit."
@@ -337,7 +337,7 @@ const cities = [
     "slug": "iphone-repair-st-louis-park",
     "title": "Mobile iPhone Repair in St. Louis Park | FIX IT Mobile",
     "description": "Request iPhone screen, battery, and charging port repair at your home or office in St. Louis Park. Tony confirms parts, price, and visit time before arrival.",
-    "h1": "Mobile iPhone Repair in St. Louis Park",
+    "h1": "Cell Phone Repair in St. Louis Park",
     "subhead": "Book a repair at home or at work.",
     "intro": [
       "Tell Tony which iPhone you have and what went wrong. For a cracked screen or weak battery, he can check part options for your model before scheduling the visit."
@@ -357,7 +357,7 @@ const cities = [
     "slug": "iphone-repair-minnetonka",
     "title": "Mobile iPhone Repair in Minnetonka | FIX IT Mobile",
     "description": "Mobile iPhone repair in Minnetonka, Minnesota. Request a screen repair at home or at work. Tony confirms the price and appointment before the visit.",
-    "h1": "Mobile iPhone Repair in Minnetonka",
+    "h1": "Cell Phone Repair in Minnetonka",
     "subhead": "Request a screen repair at home or at work.",
     "intro": [
       "If your screen still lights up after a drop, mention whether touch works across the whole display. Send the exact iPhone model so Tony can check screen options and quote the repair before driving to Minnetonka."
@@ -377,7 +377,7 @@ const cities = [
     "slug": "iphone-repair-golden-valley",
     "title": "Mobile iPhone Repair in Golden Valley | FIX IT Mobile",
     "description": "Mobile iPhone repair in Golden Valley, Minnesota. Arrange an office visit for one or more devices. Tony confirms the price and appointment before the visit.",
-    "h1": "Mobile iPhone Repair in Golden Valley",
+    "h1": "Cell Phone Repair in Golden Valley",
     "subhead": "Arrange an office visit for one or more devices.",
     "intro": [
       "For an office visit in Golden Valley, include the suite or reception desk where Tony should meet you. If a second phone needs work, list both models and symptoms so he can check the parts for each one."
@@ -397,7 +397,7 @@ const cities = [
     "slug": "iphone-repair-chanhassen",
     "title": "Mobile iPhone Repair in Chanhassen | FIX IT Mobile",
     "description": "Mobile iPhone repair in Chanhassen, Minnesota. Get help with a weak battery or charging trouble. Tony confirms the price and appointment before the visit.",
-    "h1": "Mobile iPhone Repair in Chanhassen",
+    "h1": "Cell Phone Repair in Chanhassen",
     "subhead": "Get help with a weak battery or charging trouble.",
     "intro": [
       "A phone that shuts down early and a phone that only charges with the cable at an angle may need different repairs. Describe what happens when you plug it in so Tony can plan your Chanhassen visit."
@@ -417,7 +417,7 @@ const cities = [
     "slug": "iphone-repair-shorewood",
     "title": "Mobile iPhone Repair in Shorewood | FIX IT Mobile",
     "description": "Mobile iPhone repair in Shorewood, Minnesota. Book a home visit for a cracked or unresponsive screen. Tony confirms the price and appointment before the visit.",
-    "h1": "Mobile iPhone Repair in Shorewood",
+    "h1": "Cell Phone Repair in Shorewood",
     "subhead": "Book a home visit for a cracked or unresponsive screen.",
     "intro": [
       "For a home visit in Shorewood, include the service address and a contact number that works even if the damaged phone cannot receive calls. Tony will confirm the visit and the screen options for your model."
@@ -437,7 +437,7 @@ const cities = [
     "slug": "iphone-repair-chaska",
     "title": "Mobile iPhone Repair in Chaska | FIX IT Mobile",
     "description": "Mobile iPhone repair in Chaska, Minnesota. Request a repair quote and a preferred appointment day. Tony confirms the price and appointment before the visit.",
-    "h1": "Mobile iPhone Repair in Chaska",
+    "h1": "Cell Phone Repair in Chaska",
     "subhead": "Request a repair quote and a preferred appointment day.",
     "intro": [
       "If your phone glass is cracked, mention whether the damage is on the front, back, or both. That detail and the model name help Tony check the right parts before scheduling a visit to Chaska."
