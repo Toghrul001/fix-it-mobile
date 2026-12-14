@@ -459,7 +459,7 @@
       padding: 42px;
       min-height: 720px;
       display: grid;
-      grid-template-columns: minmax(0, 1.15fr) minmax(320px, 0.85fr);
+      grid-template-columns: minmax(0, 1.08fr) minmax(320px, 0.92fr);
       gap: 34px;
       align-items: stretch;
       background:
@@ -503,6 +503,149 @@
       color: #fff7ef;
       padding: 12px 4px 12px 0;
       animation: rise 700ms ease-out both;
+    }
+
+    .hero-copy .hero-media {
+      display: none;
+    }
+
+    .hero-copy h1 {
+      max-width: 15ch;
+      margin-bottom: 12px;
+      font-size: clamp(2.1rem, 4vw, 3.55rem);
+      line-height: 1.02;
+    }
+
+    .hero-copy .hero-tagline {
+      margin-bottom: 14px;
+      font-size: 1rem;
+    }
+
+    .rating-line {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 0 0 18px;
+      color: #fff8ee;
+      font-size: 0.95rem;
+      font-weight: 750;
+    }
+
+    .rating-line .stars {
+      color: #ffd27a;
+      letter-spacing: 0.08em;
+    }
+
+    .rating-line a {
+      color: inherit;
+      text-underline-offset: 3px;
+    }
+
+    .quick-request {
+      padding: 20px;
+      border-radius: 24px;
+      background: rgba(255, 253, 249, 0.97);
+      color: var(--ink);
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.2);
+    }
+
+    .quick-request h2 {
+      margin-bottom: 4px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.55rem;
+      line-height: 1.15;
+    }
+
+    .hero .quick-request > p {
+      margin-bottom: 14px;
+      color: var(--ink-soft);
+      font-size: 0.9rem;
+      line-height: 1.45;
+    }
+
+    .quick-form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .quick-request label {
+      display: block;
+      margin-bottom: 5px;
+      font-size: 0.78rem;
+      font-weight: 750;
+    }
+
+    .quick-request input,
+    .quick-request select {
+      width: 100%;
+      min-height: 46px;
+      padding: 10px 12px;
+      border: 1px solid rgba(21, 35, 29, 0.18);
+      border-radius: 12px;
+      background: #fff;
+      color: var(--ink);
+      font: inherit;
+      font-size: 0.92rem;
+    }
+
+    .quick-request .quick-full {
+      grid-column: 1 / -1;
+    }
+
+    .quick-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 13px;
+    }
+
+    .quick-actions .button {
+      min-height: 48px;
+      padding: 12px;
+      text-align: center;
+      font-size: 0.94rem;
+    }
+
+    .quick-actions button {
+      border: 0;
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .quick-text {
+      color: var(--ink);
+      background: #f2eee8;
+      border: 1px solid rgba(21, 35, 29, 0.12);
+    }
+
+    .quick-status {
+      min-height: 1.2em;
+      margin: 9px 0 0;
+      color: var(--ink-soft);
+      font-size: 0.85rem;
+    }
+
+    .quick-status.error {
+      color: #a52d24;
+    }
+
+    .hero-panel .hero-media {
+      width: 100%;
+      margin: 0;
+    }
+
+    .hero-panel .hero-photo {
+      aspect-ratio: 4 / 3;
+    }
+
+    .hero-panel-note {
+      padding: 16px 18px;
+      border-radius: 18px;
+      background: rgba(255, 253, 249, 0.94);
+      color: var(--ink);
+      font-weight: 750;
     }
 
     .eyebrow {
@@ -1162,6 +1305,11 @@
 
       .hero {
         min-height: auto;
+        gap: 22px;
+      }
+
+      .quick-request {
+        padding: 16px;
       }
 
       .section-head {
@@ -1371,6 +1519,66 @@
   <main class="shell">
     <section class="hero" id="home">
       <div class="hero-copy">
+        <h1>Cell Phone Repair in Minneapolis &amp; the Twin Cities</h1>
+        <p class="hero-tagline"><strong>We Fit Your Schedule. We Come To You.</strong></p>
+        <div class="rating-line">
+          <span class="stars" aria-label="4.9 out of 5 stars">★★★★★</span>
+          <span>4.9 on Google</span>
+          <a href="https://www.google.com/maps?cid=3478531535981297139" target="_blank" rel="noopener noreferrer">183 reviews</a>
+        </div>
+        <form class="quick-request" id="homepage-repair-form" action="https://formspree.io/f/xojbjazk" method="POST">
+          <input type="hidden" name="_subject" value="New repair request from the homepage">
+          <h2>Request a repair</h2>
+          <p>Share the basics. Tony will confirm pricing and a visit time with you.</p>
+          <div class="quick-form-grid">
+            <div>
+              <label for="home-name">Your name</label>
+              <input id="home-name" name="First name" autocomplete="name" placeholder="Name" required>
+            </div>
+            <div>
+              <label for="home-phone">Phone number</label>
+              <input id="home-phone" name="Cell phone" type="tel" autocomplete="tel" placeholder="(612) 555-0123" required>
+            </div>
+            <div>
+              <label for="home-device">Device</label>
+              <select id="home-device" name="Device type" required>
+                <option value="">Choose device</option>
+                <option>iPhone</option>
+                <option>Samsung</option>
+                <option>iPad</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div>
+              <label for="home-service">Repair needed</label>
+              <select id="home-service" name="Requested service" required>
+                <option value="">Choose repair</option>
+                <option>Screen repair</option>
+                <option>Battery replacement</option>
+                <option>Charging port repair</option>
+                <option>Back glass repair</option>
+                <option>Camera repair</option>
+                <option>Diagnostic / not sure yet</option>
+              </select>
+            </div>
+            <div>
+              <label for="home-model">Model <span class="label-note">Optional</span></label>
+              <input id="home-model" name="Device model" placeholder="iPhone 15 Pro">
+            </div>
+            <div>
+              <label for="home-city">City</label>
+              <input id="home-city" name="City" autocomplete="address-level2" placeholder="Your city" required>
+            </div>
+          </div>
+          <div class="quick-actions">
+            <button class="button button-primary" type="submit">Send repair request</button>
+            <a class="button quick-text" href="sms:+16124242111?body=Hi%20Tony%2C%20my%20name%20is%20____.%20I%20need%20help%20repairing%20my%20____.%20I%E2%80%99m%20in%20____.%20Are%20you%20available%3F">Text Tony</a>
+          </div>
+          <p class="quick-status" id="homepage-form-status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <div class="hero-panel">
         <div class="hero-media">
           <div class="photo-slides" id="homepage-photos" role="region" aria-label="Repair and technician photos" tabindex="0">
             <img class="hero-photo" src="assets/hero-cracked-devices-optimized.jpg" alt="Cracked iPad and phone screens" fetchpriority="high">
@@ -1383,77 +1591,7 @@
             <button type="button" aria-controls="homepage-photos" aria-pressed="false">Meet Tony</button>
           </div>
         </div>
-        <h1>Cell Phone Repair in Minneapolis &amp; the Twin Cities</h1>
-        <p><strong>We Fit Your Schedule. We Come To You.</strong></p>
-        <p>Professional iPhone, iPad &amp; Samsung repair at your home, office, or workplace. Most repairs are completed in about 20-30 minutes.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="booking.html">Get a Quote</a>
-          <a class="button button-secondary" href="tel:+16124242111">Call Now</a>
-        </div>
-        <div class="hero-stats">
-          <div class="stat">
-            <strong>Easy Booking</strong>
-            <span>Send your repair request in minutes and hear back with the best next step.</span>
-          </div>
-          <div class="stat">
-            <strong>On-site</strong>
-            <span>Home, office, or convenient meeting location</span>
-          </div>
-          <div class="stat">
-            <strong>Trusted</strong>
-            <span>Friendly communication, honest recommendations, and professional mobile service.</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="hero-panel">
-        <div class="panel-card">
-          <h2>Repair, but easier.</h2>
-          <p>Built for busy schedules, quick answers, and repairs that feel professional from the first message to the final handoff.</p>
-          <div class="feature-list">
-            <div class="feature">
-              <div class="feature-badge">1</div>
-              <div>
-                <strong>Request a repair</strong>
-                <span>Tell us what device you have, what is wrong, and where you need help.</span>
-              </div>
-            </div>
-            <div class="feature">
-              <div class="feature-badge">2</div>
-              <div>
-                <strong>We review your request</strong>
-                <span>We look over the details and make sure we understand the problem before we head out.</span>
-              </div>
-            </div>
-            <div class="feature">
-              <div class="feature-badge">3</div>
-              <div>
-                <strong>We contact you</strong>
-                <span>We follow up with pricing, availability, and the best next step for your device.</span>
-              </div>
-            </div>
-          </div>
-          <div class="fee-box">
-            <div>
-              <strong>Built for convenience</strong>
-              <span>If everything looks good, we come to your home, office, or meeting spot and complete the repair on-site.</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="panel-strip">
-          <div class="strip-item">
-            <strong>Screens</strong>
-            <span>Cracks, touch, display</span>
-          </div>
-          <div class="strip-item">
-            <strong>Batteries</strong>
-            <span>Drain, swelling, shutoffs</span>
-          </div>
-          <div class="strip-item">
-            <strong>Charging</strong>
-            <span>Ports, cables, connection</span>
-          </div>
+        <div class="hero-panel-note">iPhone, Samsung &amp; iPad repair at your home or office.</div>
         </div>
       </div>
     </section>
@@ -1709,6 +1847,28 @@
     </footer>
   </main>
   <script>
+    const homepageRepairForm = document.getElementById("homepage-repair-form");
+    const homepageFormStatus = document.getElementById("homepage-form-status");
+    homepageRepairForm.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      if (!homepageRepairForm.reportValidity()) return;
+
+      homepageFormStatus.textContent = "Sending your request...";
+      homepageFormStatus.classList.remove("error");
+      try {
+        const response = await fetch(homepageRepairForm.action, {
+          method: "POST",
+          body: new FormData(homepageRepairForm),
+          headers: { Accept: "application/json" }
+        });
+        if (!response.ok) throw new Error("Request failed");
+        window.location.href = "thanks.html";
+      } catch {
+        homepageFormStatus.textContent = "We couldn't send that just now. Please text or call Tony at (612) 424-2111.";
+        homepageFormStatus.classList.add("error");
+      }
+    });
+
     const photoSlides = document.querySelector(".photo-slides");
     const photoButtons = [...document.querySelectorAll(".photo-choices button")];
     photoButtons.forEach((button, index) => {
